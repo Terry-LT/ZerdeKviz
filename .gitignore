@@ -1,0 +1,5 @@
+.godot/
+Insepration/
+*.cfg
+*.env
+quiz_statistics.csv
