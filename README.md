@@ -4,7 +4,17 @@
 
 I built ZerdeKviz to make studying more interesting without losing my focus. I wanted to stay with the material a little longer, so I turned each quiz into a fight. Every correct answer lands a hit. Every mistake costs a heart.
 
+![ZerdeKviz main menu in the campus courtyard](docs/screenshots/menu.png)
+
 The pre-alpha has one playable character, **Penguin**, and one boss, **Koala**. The other roster slots are locked.
+
+## Screenshots
+
+| Choose your fighter | Penguin vs. Koala |
+| --- | --- |
+| ![Penguin on the character selection screen](docs/screenshots/character.png) | ![Penguin and Koala facing off before battle](docs/screenshots/versus.png) |
+
+![A demo battle with both fighters, remaining hearts and a multiple-choice question](docs/screenshots/battle.png)
 
 ## Play a round
 
